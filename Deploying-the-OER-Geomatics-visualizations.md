@@ -2,15 +2,15 @@ The OER Geomatics project involves the creation of React-Three-Fiber visualizati
 
 ## Directory structure
 
-The OER Geomatics project source code is located in the OER Geomatics repository (currently private to the EML organization), in the `/src` directory. Within `/src`, each visualization is a separate directory.
+The OER Geomatics project source code is located in the OER Geomatics repository (currently private to the EML organization), in the `src` directory. Within `src`, each visualization is a separate directory.
 
-* `/src/`
+* `src/`
     * `emspectrum`: Source code for EM Spectrum visualization.
     * `geodesy`: Source code for Geodesy visualization.
     * `lidar`: Source code for LiDAR visualization.
 
 Each visualization directory (e.g. `src/geodesy`) is structured as follows:
-* `/src/geodesy/`
+* `src/geodesy/`
     * `build`: Automatically created by the `yarn build` or `npm run build` command. This folder is not tracked by version control. The contents of the `build` folder comprise the final build.
     * `node_modules`: Holds the dependencies of the project. It is automatically created when you run the command `yarn install` or `npm install`. This folder is not tracked by version control.
     * `public`: Contains the public objects and assets, such as images and `index.html`, used in the visualization.
