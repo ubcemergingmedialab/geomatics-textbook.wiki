@@ -1,5 +1,3 @@
-# Deploying the OER Geomatics visualizations
-
 The OER Geomatics project involves the creation of React-Three-Fiber visualizations to support a few chapters in the UBC Geomatics Textbook. Here is some information to assist with building and deploying these visualizations alongside the textbook.
 
 ## Directory structure
@@ -18,7 +16,7 @@ Each visualization directory (e.g. `src/geodesy`) is structured as follows:
     * `public`: Contains the public objects and assets, such as images and `index.html`, used in the visualization.
     * `src`: Contains the JavaScript source code of the visualization.
 
-## How to build and deploy to GitHub Pages
+## Building and deploying visualizations to GitHub Pages
 
 The visualizations are served from the `docs/viz` folder in the UBC Geomatics Textbook repository.
 
