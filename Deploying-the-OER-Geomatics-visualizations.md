@@ -18,7 +18,7 @@ Each visualization directory (e.g. `src/geodesy`) is structured as follows:
 
 ## Building and deploying visualizations to GitHub Pages
 
-The visualizations are served from the `docs/viz` folder in the UBC Geomatics Textbook repository.
+The visualization builds are located in the `docs/viz` folder in the UBC Geomatics Textbook repository. Each visualization is then served from its own folder inside `docs/viz`.
 
 1. In the terminal, navigate to the root directory of the visualization you wish to build (e.g. `src/geodesy`)
 
