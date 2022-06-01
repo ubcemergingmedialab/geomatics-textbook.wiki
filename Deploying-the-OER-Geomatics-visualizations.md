@@ -44,6 +44,10 @@ Each visualization is served from its own folder inside `docs/viz`.
 
 **/ In progress – subject to change! /**
 
+EM Spectrum visualization (`src/emspectrum`)
+* Lines 31 and 40, `src/App.js/`: Have links back to the textbook chapter the emspectrum visualization is associated with.
+
+
 Geodesy visualization (`src/geodesy/`)
 * Line 28, `src/App.js/`: Has a link back to the textbook chapter the geodesy visualization is associated with.
 <img src="https://user-images.githubusercontent.com/44929104/166591089-97161494-e551-493a-998f-33ba4dcaa6f6.png" width="900">
